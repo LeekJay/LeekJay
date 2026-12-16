@@ -1,10 +1,16 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeekJay/LeekJay/main/assets/masthead-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeekJay/LeekJay/main/assets/masthead-light.svg" />
-  <img alt="LeekJay" src="https://raw.githubusercontent.com/LeekJay/LeekJay/main/assets/masthead-light.svg" width="840" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeekJay/LeekJay/main/assets/masthead-m2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeekJay/LeekJay/main/assets/masthead-m2-light.svg" />
+  <img alt="LeekJay" src="https://raw.githubusercontent.com/LeekJay/LeekJay/main/assets/masthead-m2-light.svg" width="840" />
 </picture>
 
 I replace slow local checks with Rust CLIs, build standalone TypeScript tools, and send bug fixes upstream.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeekJay/LeekJay/main/assets/showcase-dual-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeekJay/LeekJay/main/assets/showcase-dual-light.svg" />
+  <img alt="ub-tools-rs cold scan benchmark and carbon-replay-viewer tactical replay preview" src="https://raw.githubusercontent.com/LeekJay/LeekJay/main/assets/showcase-dual-light.svg" width="840" />
+</picture>
 
 **Selected work**
 
@@ -18,5 +24,11 @@ I replace slow local checks with Rust CLIs, build standalone TypeScript tools, a
 - [oh-my-codex#1128](https://github.com/Yeachan-Heo/oh-my-codex/pull/1128), `realpath()` comparison eliminating omx doctor symlink false positives on Windows and POSIX.
 - [unocss/unocss#3437](https://github.com/unocss/unocss/pull/3437), conditional `--un-*-opacity` emission in preset-mini for oklch CSS-variable color tokens.
 - [CPAPro#1](https://github.com/CuzTeam/CPAPro/pull/1) and [#2](https://github.com/CuzTeam/CPAPro/pull/2), Radix Slot multi-child crash fix, Fast Refresh decoupling, and sentinel mapping for empty `<Select>` defaults.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeekJay/LeekJay/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeekJay/LeekJay/output/github-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/LeekJay/LeekJay/output/github-snake.svg" width="840" />
+</picture>
 
 Rust · TypeScript · [leekjay@foxmail.com](mailto:leekjay@foxmail.com)

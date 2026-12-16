@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 54" width="840" height="54" role="img" aria-label="LeekJay">
-  <path d="M4 13 L14 22 L4 31 M17 31 H28" fill="none" stroke="#0969da" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="42" y="32" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" letter-spacing="-0.4">LeekJay</text>
-  <line x1="0" y1="52" x2="840" y2="52" stroke="#d0d7de" stroke-width="1"/>
-  <line x1="0" y1="52" x2="52" y2="52" stroke="#0969da" stroke-width="2"/>
-</svg>
